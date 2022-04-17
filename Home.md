@@ -5,5 +5,6 @@ White Diagram:
 [[/images/whiteDiagram.jpg|]]
 
 Links to documents:
-[Use Cases](/files/puse_cases.pdf "")
-[Glossary](/files/Glossary.pdf "")
+
+[Use Cases](files/puse_cases.pdf "")
+[Glossary](files/Glossary.pdf "")
